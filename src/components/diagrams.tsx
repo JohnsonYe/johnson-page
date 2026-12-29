@@ -18,7 +18,7 @@ function FleetDiagram({ metrics }: { metrics: WorkMetric[] }) {
     <div
       className="viz fleet-viz"
       role="img"
-      aria-label="Loop from 20 coding agents through a verification harness and golden sets into self-diagnostic auto-repair"
+      aria-label="Loop from a shared fleet of 20 autonomous coding agents through a verification fleet and post-deployment golden sets into a self-diagnostic fleet"
     >
       <div className="fleet-map">
         <div className="fleet-node node-agents">
@@ -36,7 +36,7 @@ function FleetDiagram({ metrics }: { metrics: WorkMetric[] }) {
             <path d="M24 8 38 14v10c0 9-6.2 14.6-14 17-7.8-2.4-14-8-14-17V14Z" />
             <path d="m17 24 5 5 10-11" />
           </svg>
-          <b>Verification Harness</b>
+          <b>Verification Fleet</b>
         </div>
         <div className="fleet-node node-golden">
           <svg viewBox="0 0 48 48" aria-hidden="true">
@@ -51,7 +51,7 @@ function FleetDiagram({ metrics }: { metrics: WorkMetric[] }) {
             <path d="M16 8v8h8" />
             <circle cx="24" cy="24" r="3" />
           </svg>
-          <b>Self-Diagnostic Auto-Repair</b>
+          <b>Self-Diagnostic Fleet</b>
         </div>
         <svg className="fleet-arrow arrow-right" viewBox="0 0 24 24" aria-hidden="true">
           <path d="M5 12h12M13 7l5 5-5 5" />

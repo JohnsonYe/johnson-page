@@ -13,10 +13,10 @@ export const experience: TimelineItem[] = [
     title: "Principal Software Engineer",
     period: "Dec 2025 - Present",
     bullets: [
-      "Built autonomous CI/CD with verification harnesses, CI checks, and post-deploy golden sets.",
+      "Built a shared fleet of 20 autonomous coding agents and a dedicated verification and self-diagnostic fleet.",
+      "Automated pre-merge regression catch and post-deployment golden sets, cutting verification time 60%.",
+      "Shipped 100+ PRs with zero manual QA steps.",
       "Cut monthly AI spend by >90%, from more than $10,000 to a few hundred dollars.",
-      "Cut wait and verification time by 60%, with >95% zero-rollback across 100+ releases.",
-      "Led 4 engineers, 20 coding agents, and a self-diagnostic fleet that auto-repairs failures.",
     ],
   },
   {
