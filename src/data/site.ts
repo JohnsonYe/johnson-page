@@ -1,0 +1,23 @@
+export const site = {
+  name: "Johnson Ye",
+  role: "Principal Software Engineer",
+  focus: "Distributed Systems, Verification & AI Infrastructure",
+  location: "Irvine, CA",
+  domain: "johnsonye.com",
+  email: "johnsonye0303@gmail.com",
+  phone: "+1 (925) 330-2206",
+  phoneHref: "tel:+19253302206",
+  github: "https://github.com/johnsonYe",
+  linkedin: "https://www.linkedin.com/in/johnsonye0303/",
+  resumePath: "/Johnson_Ye_Resume_2026.pdf",
+  resumeFileName: "Johnson_Ye_Resume_2026.pdf",
+  avatarPath: "/avatar.jpg",
+  monogram: "JY",
+  lede: "8+ years building distributed systems, verification infrastructure, and production AI. I have led teams from 4 engineers to 30+ across the U.S. and India.",
+  impact: [
+    { value: ">90%", label: "Inference cost cut" },
+    { value: ">95%", label: "Zero-rollback rate" },
+    { value: "2.5M", label: "Daily transactions" },
+    { value: "30+", label: "Engineers led" },
+  ],
+} as const;
