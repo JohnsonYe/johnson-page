@@ -15,7 +15,7 @@ export const experience: TimelineItem[] = [
     bullets: [
       "Built a shared fleet of 20 autonomous coding agents and a dedicated verification and self-diagnostic fleet.",
       "Automated pre-merge regression catch and post-deployment golden sets, cutting verification time 60%.",
-      "Shipped 100+ PRs with zero manual QA steps.",
+      "Shipped 1,000+ PRs with zero manual QA steps.",
       "Cut monthly AI spend by >90%, from more than $10,000 to a few hundred dollars.",
     ],
   },

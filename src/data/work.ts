@@ -24,11 +24,11 @@ export const work: WorkItem[] = [
     org: "VybeOS",
     period: "Dec 2025 - Present",
     summary:
-      "Built a shared fleet of 20 autonomous coding agents plus a dedicated verification and self-diagnostic fleet. Automated pre-merge regression catch and post-deployment golden sets cut verification time 60% and shipped 100+ PRs with zero manual QA steps.",
+      "Built a shared fleet of 20 autonomous coding agents plus a dedicated verification and self-diagnostic fleet. Automated pre-merge regression catch and post-deployment golden sets cut verification time 60% and shipped 1,000+ PRs with zero manual QA steps.",
     metrics: [
       { value: "20", label: "Coding agents" },
       { value: "60%", label: "Faster verification" },
-      { value: "100+", label: "PRs shipped" },
+      { value: "1,000+", label: "PRs shipped" },
     ],
     stack: ["Agents", "Verification", "Golden sets", "CI/CD"],
   },

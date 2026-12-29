@@ -14,10 +14,4 @@ export const site = {
   avatarPath: "/avatar.jpg",
   monogram: "JY",
   lede: "8+ years building distributed systems, verification infrastructure, and production AI. I have led teams from 4 engineers to 30+ across the U.S. and India.",
-  impact: [
-    { value: ">90%", label: "Inference cost cut" },
-    { value: "20", label: "Coding agent fleet" },
-    { value: "2.5M", label: "Daily transactions" },
-    { value: "30+", label: "Engineers led" },
-  ],
 } as const;

@@ -34,14 +34,6 @@ export function Hero() {
           </div>
           <Avatar />
         </div>
-        <ul className="impact" aria-label="Selected results">
-          {site.impact.map((item) => (
-            <li key={item.label}>
-              <strong>{item.value}</strong>
-              <span>{item.label}</span>
-            </li>
-          ))}
-        </ul>
       </div>
     </section>
   );
